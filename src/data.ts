@@ -1,7 +1,7 @@
 export const profile = {
   name: "Kathiresan Chellappan",
   short: "kathir",
-  role: "ACCA Candidate · B.Com · FP&A & Valuation",
+  role: "ACCA · B.Com · FP&A & Valuation",
   location: "Chennai, IN",
   email: "kathiresan.chellappan@gmail.com",
   linkedin: "https://linkedin.com/in/kathiresan-chellappan",
@@ -146,8 +146,8 @@ export const awards = [
 export const education = [
   {
     title: "Association of Chartered Certified Accountants (ACCA)",
-    period: "Jan 2024 – Mar 2027 (expected)",
-    detail: "Top 3% worldwide",
+    period: "Jan 2024 – Dec 2026",
+    detail: "Completed · Top 3% worldwide",
   },
   {
     title: "B.Com (General)",

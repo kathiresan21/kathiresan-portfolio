@@ -256,7 +256,7 @@ function Hero() {
             className="relative size-full rounded-full"
           />
         </div>
-        <FloatCard className="-top-2 -left-6 sm:-left-12" value="8.9" label="CGPA" />
+        <FloatCard className="-top-2 -left-6 sm:-left-12" value="ACCA ✓" label="Completed Dec 2026" />
         <FloatCard className="top-1/2 -right-6 sm:-right-14" value="Top 3%" label="ACCA worldwide" delay />
         <FloatCard className="-bottom-4 left-0 sm:-left-6" value="#1" label="AIR · UK Tax" />
       </div>
@@ -316,9 +316,9 @@ function About() {
         <Card className="glass reveal rounded-3xl ring-0">
           <CardContent className="space-y-4 text-base leading-relaxed text-muted-foreground">
             <p>
-              I'm a B.Com student at Dwaraka Doss Goverdhan Doss Vaishnav College in Chennai, and I'm working through
-              the <strong className="text-foreground">ACCA</strong> qualification at the same time. My ACCA results put
-              me in the top 3% of candidates worldwide.
+              I'm a B.Com student at Dwaraka Doss Goverdhan Doss Vaishnav College in Chennai, and I completed the{" "}
+              <strong className="text-foreground">ACCA</strong> qualification alongside my degree in December 2026. My
+              ACCA results put me in the top 3% of candidates worldwide.
             </p>
             <p>
               Most of my work is FP&amp;A and valuation: integrated 3-statement models, rolling forecasts, DCF with comps
@@ -334,7 +334,7 @@ function About() {
           <CardContent>
             <ul className="space-y-3 text-sm">
               {[
-                ["📚", "ACCA, expected Mar 2027"],
+                ["✅", "ACCA completed, Dec 2026"],
                 ["🎓", "B.Com, graduating May 2026"],
                 ["📊", "Building valuation & FP&A models"],
                 ["🔎", "Looking for finance internships & analyst roles"],
