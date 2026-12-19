@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="t">
+  <title id="t">Kathiresan anime avatar</title>
+  <defs>
+    <radialGradient id="bg" cx="35%" cy="30%" r="80%">
+      <stop offset="0" stop-color="#f5d0fe"/>
+      <stop offset=".55" stop-color="#c4b5fd"/>
+      <stop offset="1" stop-color="#818cf8"/>
+    </radialGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9b48c"/>
+      <stop offset="1" stop-color="#cf9468"/>
+    </linearGradient>
+    <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a2140"/>
+      <stop offset="1" stop-color="#120d1f"/>
+    </linearGradient>
+    <linearGradient id="iris" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b2470"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <linearGradient id="suit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#312a52"/>
+      <stop offset="1" stop-color="#1b1633"/>
+    </linearGradient>
+    <clipPath id="c"><circle cx="120" cy="120" r="116"/></clipPath>
+    <style>
+      .eye{transform-box:fill-box;transform-origin:center;animation:blink 5.5s infinite}
+      .spark{transform-box:fill-box;transform-origin:center;animation:tw 2.4s ease-in-out infinite}
+      .spark.b{animation-delay:.8s}.spark.c{animation-delay:1.6s}
+      @keyframes blink{0%,94%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+      @keyframes tw{0%,100%{transform:scale(.6);opacity:.5}50%{transform:scale(1.1);opacity:1}}
+      @media (prefers-reduced-motion:reduce){.eye,.spark{animation:none}}
+    </style>
+  </defs>
+
+  <circle cx="120" cy="120" r="116" fill="url(#bg)"/>
+  <g clip-path="url(#c)">
+    <!-- back hair -->
+    <path d="M64 108C58 56 94 28 122 28c40 0 64 28 58 80l-6-6-4 10-100 0-4-10z" fill="url(#hair)"/>
+    <path d="M118 30c-2-12 6-20 16-22-6 6-8 12-6 20z" fill="url(#hair)"/>
+    <!-- body / blazer -->
+    <path d="M34 244c4-52 42-72 86-72s82 20 86 72z" fill="url(#suit)"/>
+    <path d="M100 174l20 34 20-34z" fill="#fff"/>
+    <path d="M116 182h8l3 8-7 22-7-22z" fill="#a78bfa"/>
+    <path d="M100 174l-14 8 22 36 12-10zM140 174l14 8-22 36-12-10z" fill="#3d3566"/>
+    <!-- neck -->
+    <path d="M106 146h28v30c-8 6-20 6-28 0z" fill="#c4885d"/>
+    <!-- ears -->
+    <ellipse cx="71" cy="110" rx="8" ry="12" fill="#d79c70"/>
+    <ellipse cx="169" cy="110" rx="8" ry="12" fill="#d79c70"/>
+    <!-- face -->
+    <path d="M72 100c0-30 22-44 48-44s48 14 48 44c0 34-20 60-48 62-28-2-48-28-48-62z" fill="url(#skin)"/>
+    <!-- sideburns -->
+    <path d="M70 96l6 2 2 18-6-4zM170 96l-6 2-2 18 6-4z" fill="url(#hair)"/>
+    <!-- bangs -->
+    <path d="M62 104C58 60 88 34 124 36c34 2 60 26 56 70l-11-22-7 16-11-26-11 22-10-26-11 24-11-26-10 26-9-22-9 24z" fill="url(#hair)"/>
+    <path d="M100 46c14-6 34-4 46 4" stroke="#5b4a8a" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>
+    <!-- brows -->
+    <path d="M86 95q12-6 24 0" stroke="#1b1430" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <path d="M130 95q12-6 24 0" stroke="#1b1430" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <!-- eyes -->
+    <g class="eye">
+      <ellipse cx="98" cy="114" rx="12.5" ry="14.5" fill="#fff"/>
+      <ellipse cx="99" cy="116" rx="9.5" ry="12.5" fill="url(#iris)"/>
+      <ellipse cx="99" cy="117" rx="4.5" ry="6.5" fill="#120d1f"/>
+      <circle cx="95" cy="110" r="4" fill="#fff"/>
+      <circle cx="103" cy="122" r="1.8" fill="#fff"/>
+      <path d="M84 107q14-12 29-1" stroke="#120d1f" stroke-width="4" fill="none" stroke-linecap="round"/>
+    </g>
+    <g class="eye">
+      <ellipse cx="142" cy="114" rx="12.5" ry="14.5" fill="#fff"/>
+      <ellipse cx="141" cy="116" rx="9.5" ry="12.5" fill="url(#iris)"/>
+      <ellipse cx="141" cy="117" rx="4.5" ry="6.5" fill="#120d1f"/>
+      <circle cx="137" cy="110" r="4" fill="#fff"/>
+      <circle cx="145" cy="122" r="1.8" fill="#fff"/>
+      <path d="M127 106q15-11 29 1" stroke="#120d1f" stroke-width="4" fill="none" stroke-linecap="round"/>
+    </g>
+    <!-- blush, nose, mouth -->
+    <ellipse cx="86" cy="132" rx="9" ry="4" fill="#ff7aa8" opacity=".45"/>
+    <ellipse cx="154" cy="132" rx="9" ry="4" fill="#ff7aa8" opacity=".45"/>
+    <path d="M120 124q-2 4 2 5" stroke="#a8693f" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M109 139q11 12 22 0q-11 4-22 0z" fill="#8a2c45"/>
+    <path d="M113 141q7 2 14 0" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- sparkles -->
+  <path class="spark" d="M200 50l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#fff"/>
+  <path class="spark b" d="M40 60l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#fff"/>
+  <path class="spark c" d="M28 150l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z" fill="#fff"/>
+
+  <!-- chart badge -->
+  <circle cx="196" cy="196" r="24" fill="#0f0b1e" stroke="#fff" stroke-width="3"/>
+  <polyline points="182,206 191,196 198,201 210,186" fill="none" stroke="#6ee7b7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M203 185h8v8" fill="none" stroke="#6ee7b7" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
