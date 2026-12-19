@@ -147,7 +147,7 @@ export const education = [
   {
     title: "Association of Chartered Certified Accountants (ACCA)",
     period: "Jan 2024 – Dec 2026",
-    detail: "Completed · Top 3% worldwide",
+    detail: "Completed · Top 1% worldwide, best performer",
   },
   {
     title: "B.Com (General)",

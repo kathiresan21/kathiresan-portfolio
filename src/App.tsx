@@ -257,21 +257,21 @@ function Hero() {
           />
         </div>
         <FloatCard className="-top-2 -left-6 sm:-left-12" value="ACCA ✓" label="Completed Dec 2026" />
-        <FloatCard className="top-1/2 -right-6 sm:-right-14" value="Top 3%" label="ACCA worldwide" delay />
-        <FloatCard className="-bottom-4 left-0 sm:-left-6" value="#1" label="AIR · UK Tax" />
+        <FloatCard className="top-1/2 -right-6 sm:-right-14" value="Top 1%" label="ACCA best performer" delay />
+        <FloatCard className="-bottom-6 left-0 sm:-left-6" value="All India Rank" label={<><b className="text-foreground">#1</b> UK Taxation<br /><b className="text-foreground">#3</b> Financial Reporting</>} />
       </div>
     </section>
   )
 }
 
-function FloatCard({ className, value, label, delay }: { className: string; value: string; label: string; delay?: boolean }) {
+function FloatCard({ className, value, label, delay }: { className: string; value: string; label: React.ReactNode; delay?: boolean }) {
   return (
     <div
       className={cn("glass floaty absolute rounded-2xl bg-background/70 px-3 py-2 text-left sm:px-4", className)}
       style={delay ? { animationDelay: "-3s" } : undefined}
     >
       <b className="block font-heading text-base text-gradient sm:text-lg">{value}</b>
-      <span className="text-[11px] text-muted-foreground sm:text-xs">{label}</span>
+      <span className="block text-[11px] leading-snug text-muted-foreground sm:text-xs">{label}</span>
     </div>
   )
 }
@@ -318,7 +318,7 @@ function About() {
             <p>
               I'm a B.Com student at Dwaraka Doss Goverdhan Doss Vaishnav College in Chennai, and I completed the{" "}
               <strong className="text-foreground">ACCA</strong> qualification alongside my degree in December 2026. My
-              ACCA results put me in the top 3% of candidates worldwide.
+              ACCA results put me in the top 1% of candidates worldwide, among the best performers.
             </p>
             <p>
               Most of my work is FP&amp;A and valuation: integrated 3-statement models, rolling forecasts, DCF with comps
