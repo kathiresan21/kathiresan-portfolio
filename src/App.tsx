@@ -316,8 +316,8 @@ function About() {
         <Card className="glass reveal rounded-3xl ring-0">
           <CardContent className="space-y-4 text-base leading-relaxed text-muted-foreground">
             <p>
-              I'm a B.Com student at Dwaraka Doss Goverdhan Doss Vaishnav College in Chennai, and I completed the{" "}
-              <strong className="text-foreground">ACCA</strong> qualification alongside my degree in December 2026. My
+              I'm a B.Com graduate (2026) from Dwaraka Doss Goverdhan Doss Vaishnav College in Chennai, and I completed
+              the <strong className="text-foreground">ACCA</strong> qualification alongside my degree in December 2026. My
               ACCA results put me in the top 1% of candidates worldwide, among the best performers.
             </p>
             <p>
@@ -335,7 +335,7 @@ function About() {
             <ul className="space-y-3 text-sm">
               {[
                 ["✅", "ACCA completed, Dec 2026"],
-                ["🎓", "B.Com, graduating May 2026"],
+                ["🎓", "B.Com graduate, May 2026"],
                 ["📊", "Building valuation & FP&A models"],
                 ["🔎", "Looking for finance internships & analyst roles"],
               ].map(([e, t]) => (

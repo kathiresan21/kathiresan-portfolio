@@ -151,7 +151,7 @@ export const education = [
   },
   {
     title: "B.Com (General)",
-    period: "Jul 2023 – May 2026",
+    period: "Jul 2023 – May 2026 · Graduated",
     detail: "Dwaraka Doss Goverdhan Doss Vaishnav College, Chennai · CGPA 8.9/10",
   },
 ]
